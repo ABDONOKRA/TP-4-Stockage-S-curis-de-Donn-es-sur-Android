@@ -3,8 +3,7 @@
 Ce projet est une application Android de démonstration axée sur la **cybersécurité** et la **protection des données locales**. Elle permet à un utilisateur de créer un compte et de sauvegarder des notes privées dans un environnement hautement sécurisé.
 
 ## 📺 Démo Vidéo
-> **Note :** Vous pouvez insérer ici le lien vers votre enregistrement d'écran.
-> [Lien vers la vidéo de démonstration (Français)](#)
+https://github.com/user-attachments/assets/e8b729e9-9de2-4f86-9ffe-c56bacdef5ec
 
 ---
 
